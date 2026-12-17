@@ -29,6 +29,7 @@ Code cho lộ trình 24 buổi trong `lo-trinh-hsg-tin-do-thi-qhd-python.md`.
 | 23 | Thi thử số 3, chữa theo lỗi hay gặp | TONGCON, GIOHANG, PHATUONG | |
 | 24 | Đề khởi động, thư viện code mẫu, kiểm tra máy | SONT, NOIMANG, LATGACH | |
 
+Ôn tập + kiểm tra cuối giai đoạn 1 (buổi 1–3, 120 phút): `kiemtra_gd1/` gồm đề KHOHANG (cộng dồn + bisect), QUAYTHUOC (heapq), DOITUYEN (tổ hợp, quay lui cắt nhánh) và 3 bài ôn GHEPSO, CUASO, MATKHAU.
 Kiểm tra cuối giai đoạn 2 (120 phút): `kiemtra_gd2/` gồm MUAVE, BALO, NUI.
 Kiểm tra cuối giai đoạn 3 (120 phút): `kiemtra_gd3/` gồm XEPHANG, CUUHOA (lưới 1000×1000), TRUNGCHUYEN.
 Kiểm tra cuối giai đoạn 4 (thi thử nửa chặng, 150 phút): `kiemtra_gd4/` gồm DONGHANG (QHĐ), CHONTUYEN (Dijkstra), PHANCUM (cây khung đồ thị dày).
